@@ -1,0 +1,31 @@
+# Definizione dell'add-on Vagolo per Home Assistant OS.
+# La versione viene aggiornata automaticamente dalla pipeline del repository
+# vagolo a ogni tag vX.Y.Z; Home Assistant scarica l'immagine
+# ghcr.io/paolodemarco81/vagolo:<version>.
+name: Vagolo
+version: "0.0.0"
+slug: vagolo
+description: Pianificazione di viaggi di gruppo
+url: https://github.com/paolodemarco81/vagolo-addon
+arch:
+  - aarch64
+image: ghcr.io/paolodemarco81/vagolo
+init: false
+startup: application
+boot: auto
+# Backup "a freddo": HA ferma l'add-on durante il backup, così il file
+# SQLite in /data viene copiato in uno stato coerente
+backup: cold
+ports:
+  8080/tcp: 8099
+ports_description:
+  8080/tcp: Interfaccia web (da esporre col tunnel Cloudflare)
+watchdog: http://[HOST]:[PORT:8080]/up
+options:
+  app_url: "https://vagolo.example.com"
+  locale: it
+  debug: false
+schema:
+  app_url: url
+  locale: list(it|en)
+  debug: bool
