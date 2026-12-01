@@ -1,3 +1,7 @@
+## 0.2.14
+
+- Deploy continuo: ogni push su main va in produzione
+
 ## 0.2.0
 
 - Rilascio automatico da paolodemarco81/vagolo@b79a90a
