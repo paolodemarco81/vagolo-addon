@@ -9,6 +9,7 @@ Web app per pianificare viaggi di gruppo, in esecuzione sul tuo Home Assistant.
 | `app_url` | Indirizzo pubblico con cui raggiungi Vagolo, per esempio `https://vagolo.tuodominio.it`. Serve per i link nelle email e negli inviti. |
 | `locale`  | Lingua predefinita dell'interfaccia (`it` o `en`). |
 | `debug`   | Mostra gli errori dettagliati. Da tenere spento in uso normale. |
+| `superadmin_email` | Se compilata, all'avvio crea il superadmin con questa email e scrive una password casuale **una sola volta** nel Registro dell'app. Se l'utente esiste già lo promuove senza cambiargli la password. Dopo il primo accesso cambia la password e svuota l'opzione. |
 
 ## Accesso dall'esterno con Cloudflare Tunnel
 

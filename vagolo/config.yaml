@@ -25,7 +25,9 @@ options:
   app_url: "https://vagolo.example.com"
   locale: it
   debug: false
+  superadmin_email: ""
 schema:
   app_url: url
   locale: list(it|en)
   debug: bool
+  superadmin_email: str?
