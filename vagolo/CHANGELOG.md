@@ -1,3 +1,7 @@
+## 0.2.17
+
+- SyncTripDays: tipi più precisi per PHPStan
+
 ## 0.2.15
 
 - Superadmin creato all'avvio dall'opzione superadmin_email dell'add-on
