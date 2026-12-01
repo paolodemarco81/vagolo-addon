@@ -8,12 +8,14 @@ pubblica l'immagine `ghcr.io/paolodemarco81/vagolo` (linux/arm64).
 
 1. **Credenziali per GHCR.** L'immagine è privata (contiene il codice), quindi
    Home Assistant deve potersi autenticare. Crea su GitHub un token *classic*
-   con il solo permesso `read:packages`, poi in Home Assistant:
-   **Impostazioni → Componenti aggiuntivi → Store → ⋮ → Registri** e aggiungi
+   (GHCR non accetta i token fine-grained) con il solo permesso
+   `read:packages`, poi in Home Assistant:
+   **Impostazioni → App → Installa app → ⋮ → Registri** e aggiungi
+   (se la voce non c'è, attiva la Modalità avanzata nel profilo utente)
    - registro: `ghcr.io`
    - utente: `paolodemarco81`
    - password: il token
-2. **Repository.** Sempre dallo Store: **⋮ → Repository** e aggiungi
+2. **Repository.** Sempre dallo store delle app: **⋮ → Repository** e aggiungi
    `https://github.com/paolodemarco81/vagolo-addon`.
 3. Installa **Vagolo**, imposta `app_url` nella scheda Configurazione e avvia.
 
