@@ -1,3 +1,7 @@
+## 0.2.15
+
+- Superadmin creato all'avvio dall'opzione superadmin_email dell'add-on
+
 ## 0.2.14
 
 - Deploy continuo: ogni push su main va in produzione
