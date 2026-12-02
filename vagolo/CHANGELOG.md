@@ -1,3 +1,7 @@
+## 0.2.23
+
+- Registro delle modifiche del viaggio (scheda Attività)
+
 ## 0.2.22
 
 - Tutta l'interfaccia in italiano e installabile come app (PWA)
