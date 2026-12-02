@@ -11,6 +11,20 @@ Web app per pianificare viaggi di gruppo, in esecuzione sul tuo Home Assistant.
 | `debug`   | Mostra gli errori dettagliati. Da tenere spento in uso normale. |
 | `superadmin_email` | Se compilata, all'avvio crea il superadmin con questa email e scrive una password casuale **una sola volta** nel Registro dell'app. Se l'utente esiste già lo promuove senza cambiargli la password. Dopo il primo accesso cambia la password e svuota l'opzione. |
 
+## Posta in uscita (facoltativa)
+
+Serve per il recupero della password e le email di verifica. Senza, Vagolo
+funziona lo stesso ma le email finiscono solo nel registro dell'app.
+
+| Opzione | Esempio |
+|---------|---------|
+| `mail_host` | `smtp.tuodominio.it` (lascialo vuoto per non spedire email) |
+| `mail_port` | `587` con `smtp` (STARTTLS) oppure `465` con `smtps` |
+| `mail_scheme` | `smtp` o `smtps` |
+| `mail_username` | `vagolo@tuodominio.it` |
+| `mail_password` | la password della casella |
+| `mail_from` | indirizzo mittente; se vuoto usa `mail_username` |
+
 ## Accesso dall'esterno con Cloudflare Tunnel
 
 L'add-on ascolta sulla porta **8099** dell'host (8080 nel container).
