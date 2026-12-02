@@ -1,3 +1,7 @@
+## 0.2.28
+
+- Pannello del superadmin
+
 ## 0.2.27
 
 - Calendario personale (iCal) e itinerario da stampare
