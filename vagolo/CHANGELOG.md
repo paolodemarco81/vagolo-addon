@@ -1,3 +1,7 @@
+## 0.2.32
+
+- Tipo corretto per PHPStan nel ricalcolo delle quote
+
 ## 0.2.29
 
 - Modalità offline
