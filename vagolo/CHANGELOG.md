@@ -1,3 +1,7 @@
+## 0.2.19
+
+- Invito: email verificata con forceFill (tipi PHPStan)
+
 ## 0.2.17
 
 - SyncTripDays: tipi più precisi per PHPStan
