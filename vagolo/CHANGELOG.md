@@ -1,3 +1,7 @@
+## 0.2.22
+
+- Tutta l'interfaccia in italiano e installabile come app (PWA)
+
 ## 0.2.21
 
 - Nomi dei fusi in italiano (es. ora dell'Europa centrale)
