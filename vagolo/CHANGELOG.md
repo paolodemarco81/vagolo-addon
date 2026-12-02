@@ -1,3 +1,7 @@
+## 0.2.34
+
+- Tipo esplicito per le chiavi VAPID (PHPStan)
+
 ## 0.2.32
 
 - Tipo corretto per PHPStan nel ricalcolo delle quote
