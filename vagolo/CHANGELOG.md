@@ -1,3 +1,7 @@
+## 0.2.20
+
+- Prenotazioni e documenti del viaggio
+
 ## 0.2.19
 
 - Invito: email verificata con forceFill (tipi PHPStan)
