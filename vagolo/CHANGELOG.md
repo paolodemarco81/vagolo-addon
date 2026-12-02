@@ -1,3 +1,7 @@
+## 0.2.21
+
+- Nomi dei fusi in italiano (es. ora dell'Europa centrale)
+
 ## 0.2.20
 
 - Prenotazioni e documenti del viaggio
