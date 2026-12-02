@@ -1,3 +1,7 @@
+## 0.2.25
+
+- Spese: evidenzia "tu" con la sottolineatura (contrasto)
+
 ## 0.2.24
 
 - Registro spese: chi ha pagato, quote, saldi e rimborsi
