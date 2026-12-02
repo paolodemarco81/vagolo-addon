@@ -1,3 +1,7 @@
+## 0.2.27
+
+- Calendario personale (iCal) e itinerario da stampare
+
 ## 0.2.26
 
 - Rifiniture: passaggio dell'organizzatore, posta SMTP, titolo dei giorni

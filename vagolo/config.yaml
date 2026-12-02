@@ -3,7 +3,7 @@
 # vagolo a ogni tag vX.Y.Z; Home Assistant scarica l'immagine
 # ghcr.io/paolodemarco81/vagolo:<version>.
 name: Vagolo
-version: "0.2.26"
+version: "0.2.27"
 slug: vagolo
 description: Pianificazione di viaggi di gruppo
 url: https://github.com/paolodemarco81/vagolo-addon
