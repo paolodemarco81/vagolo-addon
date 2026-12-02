@@ -1,3 +1,7 @@
+## 0.2.36
+
+- Lista dei suggerimenti come list per PHPStan
+
 ## 0.2.34
 
 - Tipo esplicito per le chiavi VAPID (PHPStan)
