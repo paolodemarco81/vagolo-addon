@@ -1,3 +1,7 @@
+## 0.2.29
+
+- Modalità offline
+
 ## 0.2.28
 
 - Pannello del superadmin
