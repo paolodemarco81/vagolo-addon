@@ -1,3 +1,7 @@
+## 0.2.24
+
+- Registro spese: chi ha pagato, quote, saldi e rimborsi
+
 ## 0.2.23
 
 - Registro delle modifiche del viaggio (scheda Attività)
