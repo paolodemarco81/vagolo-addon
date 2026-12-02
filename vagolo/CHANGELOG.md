@@ -1,3 +1,7 @@
+## 0.2.26
+
+- Rifiniture: passaggio dell'organizzatore, posta SMTP, titolo dei giorni
+
 ## 0.2.25
 
 - Spese: evidenzia "tu" con la sottolineatura (contrasto)
