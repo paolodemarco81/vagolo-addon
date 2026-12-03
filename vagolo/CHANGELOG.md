@@ -1,3 +1,7 @@
+## 0.2.37
+
+- Nuova grafica
+
 ## 0.2.36
 
 - Lista dei suggerimenti come list per PHPStan
