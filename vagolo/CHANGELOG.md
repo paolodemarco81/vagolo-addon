@@ -1,3 +1,7 @@
+## 0.2.40
+
+- Sezioni del viaggio attivabili come moduli
+
 ## 0.2.39
 
 - Tipo esplicito per le risposte vincenti (PHPStan)
