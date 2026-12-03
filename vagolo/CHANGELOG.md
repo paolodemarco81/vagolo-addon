@@ -1,3 +1,7 @@
+## 0.2.39
+
+- Tipo esplicito per le risposte vincenti (PHPStan)
+
 ## 0.2.37
 
 - Nuova grafica
