@@ -1,3 +1,7 @@
+## 0.2.44
+
+- Mappa: percorso collegato tra un giorno e l'altro
+
 ## 0.2.43
 
 - Suggerimenti dei luoghi mentre si scrive
