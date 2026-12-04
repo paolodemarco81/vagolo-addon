@@ -1,3 +1,7 @@
+## 0.2.42
+
+- Estensione mbstring nell'immagine (errore 500 sulle tappe)
+
 ## 0.2.41
 
 - Date e ore in 24 ore con selettori propri; geocodifica che non blocca il salvataggio
