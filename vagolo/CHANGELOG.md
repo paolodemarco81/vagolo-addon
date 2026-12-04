@@ -1,3 +1,7 @@
+## 0.2.43
+
+- Suggerimenti dei luoghi mentre si scrive
+
 ## 0.2.42
 
 - Estensione mbstring nell'immagine (errore 500 sulle tappe)
