@@ -1,3 +1,7 @@
+## 0.2.45
+
+- Logo: payoff "powered by Plan.Go.Reload" in basso a destra
+
 ## 0.2.44
 
 - Mappa: percorso collegato tra un giorno e l'altro
