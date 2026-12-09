@@ -1,3 +1,7 @@
+## 0.2.50
+
+- Email: formattazione del tema CSS
+
 ## 0.2.45
 
 - Logo: payoff "powered by Plan.Go.Reload" in basso a destra
