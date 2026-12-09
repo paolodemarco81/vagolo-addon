@@ -1,3 +1,8 @@
+## 0.2.53
+
+- Agenzie: staff che gestisce i viaggi dell'agenzia
+- Agenzie: le sezioni del nuovo viaggio restano tutte accese
+
 ## 0.2.50
 
 - Email: formattazione del tema CSS
