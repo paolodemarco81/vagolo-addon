@@ -1,3 +1,9 @@
+## 0.2.57
+
+- Meteo e tempi di guida nell'itinerario, prenotazioni inoltrate via email
+- PHPStan: due controlli superflui
+- Test del meteo con più luoghi
+
 ## 0.2.53
 
 - Agenzie: staff che gestisce i viaggi dell'agenzia
