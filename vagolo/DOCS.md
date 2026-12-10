@@ -25,6 +25,20 @@ funziona lo stesso ma le email finiscono solo nel registro dell'app.
 | `mail_password` | la password della casella |
 | `mail_from` | indirizzo mittente; se vuoto usa `mail_username` |
 
+## Prenotazioni via email (facoltative)
+
+Ogni viaggio può avere un indirizzo a cui inoltrare le conferme di voli,
+hotel e auto: Vagolo le trasforma in prenotazioni. Le email arrivano su
+Resend, che le segnala a `https://<app_url>/webhooks/resend`.
+
+| Opzione | Esempio |
+|---------|---------|
+| `inbound_domain` | `abc123.resend.app` (l'indirizzo di ricezione di Resend) |
+| `inbound_api_key` | chiave API di Resend con accesso completo (serve per leggere le email) |
+| `inbound_webhook_secret` | segreto `whsec_…` del webhook `email.received` |
+
+Servono tutte e tre; se ne manca una la funzione resta spenta.
+
 ## Accesso dall'esterno con Cloudflare Tunnel
 
 L'add-on ascolta sulla porta **8099** dell'host (8080 nel container).

@@ -32,6 +32,9 @@ options:
   mail_username: ""
   mail_password: ""
   mail_from: ""
+  inbound_domain: ""
+  inbound_api_key: ""
+  inbound_webhook_secret: ""
 schema:
   app_url: url
   locale: list(it|en)
@@ -43,3 +46,6 @@ schema:
   mail_username: str?
   mail_password: password?
   mail_from: str?
+  inbound_domain: str?
+  inbound_api_key: password?
+  inbound_webhook_secret: password?
