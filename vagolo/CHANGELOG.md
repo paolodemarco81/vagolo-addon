@@ -1,3 +1,8 @@
+## 0.2.70
+
+- Voli con partenza e arrivo: arco tratteggiato sulla mappa e tappe collegate in ordine
+- Test: giorno creato a mano
+
 ## 0.2.67
 
 - Selettore del fuso orario con ricerca
