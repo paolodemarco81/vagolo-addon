@@ -1,3 +1,10 @@
+## 0.2.67
+
+- Selettore del fuso orario con ricerca
+- Modulo dedicato ai voli
+- Dati degli aeroporti esclusi dalla formattazione
+- I voli senza tratte restano compatibili (titolo e fusi a mano)
+
 ## 0.2.61
 
 - Hotel dalle conferme in chiaro e tappa automatica
