@@ -1,3 +1,7 @@
+## 0.2.61
+
+- Hotel dalle conferme in chiaro e tappa automatica
+
 ## 0.2.59
 
 - Email aggiuntive per inoltrare le prenotazioni
