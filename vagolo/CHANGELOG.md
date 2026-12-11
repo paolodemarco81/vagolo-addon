@@ -1,3 +1,7 @@
+## 0.2.59
+
+- Email aggiuntive per inoltrare le prenotazioni
+
 ## 0.2.57
 
 - Meteo e tempi di guida nell'itinerario, prenotazioni inoltrate via email
