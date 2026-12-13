@@ -1,3 +1,7 @@
+## 0.2.73
+
+- Le finestre dei moduli non si chiudono più toccando fuori (#16)
+
 ## 0.2.70
 
 - Voli con partenza e arrivo: arco tratteggiato sulla mappa e tappe collegate in ordine
